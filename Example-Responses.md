@@ -11,7 +11,7 @@ getPanel - success
 		"RecipientID": "MLRP_7OPhUKyNICMBG4Z",
 		"FirstName": "Alex",
 		"LastName": "Vyushkov",
-		"Email": "avyushko@nd.edu",
+		"Email": "email@example.com",
 		"ExternalDataReference": null,
 		"Unsubscribed": "0",
 		"EmbeddedData": []
