@@ -5,6 +5,18 @@ sendSurveyToPanel, sendSurveyToIndividual - success
       "Result": {"Success":true,"EmailDistributionID":"EMD_0DQNoLbdDMeGvK5","DistributionQueueID":"EMD_0DQNoLbdDMeGvK5"}
     }
 
+getPanel - success
+
+	[{
+		"RecipientID": "MLRP_7OPhUKyNICMBG4Z",
+		"FirstName": "Alex",
+		"LastName": "Vyushkov",
+		"Email": "avyushko@nd.edu",
+		"ExternalDataReference": null,
+		"Unsubscribed": "0",
+		"EmbeddedData": []
+	}]
+
 getLegacyResponseData - success
 
 	{
