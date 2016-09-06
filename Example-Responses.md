@@ -5,6 +5,25 @@ sendSurveyToPanel, sendSurveyToIndividual - success
       "Result": {"Success":true,"EmailDistributionID":"EMD_0DQNoLbdDMeGvK5","DistributionQueueID":"EMD_0DQNoLbdDMeGvK5"}
     }
 
+getLegacyResponseData - success
+
+	{
+		"R_2sPsOsGV0GSrLJb": {
+			"ResponseSet": "Default Response Set",
+			"Name": "Anonymous",
+			"ExternalDataReference": "",
+			"EmailAddress": "",
+			"IPAddress": "129.74.117.12",
+			"Status": "4",
+			"StartDate": "2016-04-08 12:04:00",
+			"EndDate": "2016-04-08 12:04:00",
+			"Finished": "1",
+			"SubjectID": "PY0001",
+			"Q1": 1,
+			"Q2": 3
+		}
+	}
+
 getLegacyResponseData - success, ResponsesInProgress=1
 
 	{
