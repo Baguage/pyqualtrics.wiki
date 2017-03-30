@@ -1,3 +1,14 @@
+CreateResponseExport - success
+   {
+	u'meta': {
+		u'httpStatus': u'200-OK',
+		u'requestId': u'750c1b90-0a0d-407f-939f-cd220dbb112a'
+	},
+	u'result': {
+		u'id': u'ES_f76o6ccltqp9qqnjeogdfpp9tr'
+	}
+   }
+
 sendSurveyToPanel, sendSurveyToIndividual - success
 
     {
